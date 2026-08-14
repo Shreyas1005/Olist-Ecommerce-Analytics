@@ -74,3 +74,47 @@ Insights & Recommendations
 - **Order Fulfillment:** Approximately **97.8% of orders were recorded as delivered**, with the remaining orders distributed across other order statuses.
 
 - **Delivery Performance:** For orders with a recorded customer-delivery date, the analysis measured an average delivery duration of approximately **12 days**, with a median of **10 days**.
+
+---
+
+## 📊 Key Visualizations
+
+### 1. Monthly Revenue Trend
+Tracks monthly revenue performance and highlights changes in marketplace activity over time.
+
+![Monthly Revenue Trend](reports/figures/monthly_revenue_trend.png)
+
+---
+
+### 2. Top Product Categories by Revenue
+Highlights the highest-revenue product categories and provides a view of category-level revenue concentration.
+
+![Top Categories by Revenue](reports/figures/top_10_categories_revenue.png)
+
+---
+
+### 3. Revenue by State
+Shows the geographic distribution of marketplace revenue and identifies the strongest revenue-generating states.
+
+![Revenue by State](reports/figures/top_10_states_revenue.png)
+
+---
+
+### 4. Top Customers by Revenue
+Identifies the highest-value customers based on their contribution to overall product revenue.
+
+![Top Customers](reports/figures/top_customers.png)
+
+---
+
+### 5. Top Sellers by Revenue
+Highlights the sellers contributing the highest revenue to the marketplace.
+
+![Top Sellers](reports/figures/top_sellers.png)
+
+---
+
+### 6. Customer Review Distribution
+Analyzes the distribution of customer review scores to provide an overview of customer satisfaction patterns.
+
+![Review Distribution](reports/figures/review_distribution.png)
