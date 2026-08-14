@@ -38,7 +38,6 @@ The objective is to understand marketplace performance and identify factors infl
 
 ## 🔄 Analytical Workflow
 
-```text
 Raw Data
    ↓
 Data Validation & Cleaning
@@ -54,3 +53,24 @@ Business KPI Analysis
 Visualization
    ↓
 Insights & Recommendations
+
+---
+
+
+## 💡 Key Business Insights
+
+- **Revenue & Order Performance:** The analysis generated approximately **$13.59M in product revenue** across **98,666 orders**, with an average order value of approximately **$137.75**.
+
+- **Revenue Growth:** Monthly revenue expanded significantly during the observed period, reaching a peak of approximately **$1.01M in November 2017**.
+
+- **Category Performance:** The **Beauty & Health** category generated the highest revenue at approximately **$1.26M**. The top three revenue-generating categories collectively contributed approximately **25.8% of total product revenue**.
+
+- **Geographic Concentration:** **São Paulo (SP)** generated approximately **$5.20M**, representing about **38.3% of total product revenue**. São Paulo, Rio de Janeiro, and Minas Gerais together accounted for approximately **63.4%** of revenue.
+
+- **Payment Behavior:** **Credit cards** represented approximately **78.3% of the total payment value** captured in the payment analysis, making them the dominant payment method.
+
+- **Customer Experience:** Approximately **77.1% of recorded reviews were rated 4 or 5**, while **14.7% were rated 1 or 2**, providing a clear view of overall customer sentiment distribution.
+
+- **Order Fulfillment:** Approximately **97.8% of orders were recorded as delivered**, with the remaining orders distributed across other order statuses.
+
+- **Delivery Performance:** For orders with a recorded customer-delivery date, the analysis measured an average delivery duration of approximately **12 days**, with a median of **10 days**.
